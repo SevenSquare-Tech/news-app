@@ -11,6 +11,8 @@ Here're some of the project's best features:
 - Clean UI
 - User can share the news via What's App Message and Email
 
+  [Step-by-step guide to build a React Native News App with Push Notifications & Live Feed.](https://www.sevensquaretech.com/create-react-native-news-app-github-code/)
+
 <h2>🛠️ Installation Steps:</h2>
 
 <p>1. Install Expo CLI</p>
